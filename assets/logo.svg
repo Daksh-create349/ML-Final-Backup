@@ -1,0 +1,6 @@
+<svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Retain logo">
+  <rect x="1" y="1" width="30" height="30" rx="8" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1.5"/>
+  <path d="M16 7.5C11.3056 7.5 7.5 11.3056 7.5 16C7.5 20.6944 11.3056 24.5 16 24.5C19.2225 24.5 22.0268 22.7068 23.4659 20.0642" stroke="#18181B" stroke-width="2" stroke-linecap="round"/>
+  <path d="M16 11.5C13.5147 11.5 11.5 13.5147 11.5 16C11.5 18.4853 13.5147 20.5 16 20.5C18.4853 20.5 20.5 18.4853 20.5 16" stroke="#4F46E5" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="20.5" cy="11.5" r="2" fill="#4F46E5"/>
+</svg>
